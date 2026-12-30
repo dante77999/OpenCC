@@ -146,7 +146,7 @@
   },
   "dependencies": {
     "node-addon-api": "^8.7.0",
-    "node-gyp": "^12.3.0",
+    "node-gyp": "^13.2.0",
     "node-gyp-build": "^4.8.4"
   },
   "optionalDependencies": {
